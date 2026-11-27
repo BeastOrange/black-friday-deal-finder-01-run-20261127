@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DealPulse — Black Friday 2026 Deal Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-badge">2026 LIVE</div>
+        <h1 class="brand-title">Deal<span>Pulse</span></h1>
+        <p class="brand-tagline">Real Black Friday Deals · Individually Checked &amp; Verified</p>
+      </div>
+      <div class="header-meta">
+        <div class="meta-pill">
+          <span class="meta-label">Total Deals</span>
+          <span class="meta-val" id="header-total-count">36 Verified</span>
+        </div>
+        <div class="meta-pill">
+          <span class="meta-label">Check Date</span>
+          <span class="meta-val">2026-11-27</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <section class="controls-panel">
+      <!-- Search Input -->
+      <div class="search-row">
+        <div class="search-wrap">
+          <input
+            type="search"
+            id="search-input"
+            class="search-input"
+            placeholder="Search products, brands, or stores (e.g. AirPods, Sony, Best Buy)..."
+            autocomplete="off"
+            aria-label="Search deals"
+          >
+        </div>
+      </div>
+
+      <!-- Category Filter Chips -->
+      <div class="category-section">
+        <label class="filter-label">Category</label>
+        <div class="category-chips" id="category-chips" role="radiogroup" aria-label="Filter by category">
+          <button class="chip active" data-category="ALL" type="button">All Categories</button>
+          <button class="chip" data-category="Tech" type="button">Tech</button>
+          <button class="chip" data-category="Audio" type="button">Audio</button>
+          <button class="chip" data-category="Gaming" type="button">Gaming</button>
+          <button class="chip" data-category="TVs" type="button">TVs</button>
+          <button class="chip" data-category="Laptops" type="button">Laptops</button>
+          <button class="chip" data-category="Smart Home" type="button">Smart Home</button>
+          <button class="chip" data-category="Home &amp; Kitchen" type="button">Home &amp; Kitchen</button>
+          <button class="chip" data-category="Appliances" type="button">Appliances</button>
+          <button class="chip" data-category="Beauty" type="button">Beauty</button>
+        </div>
+      </div>
+
+      <!-- Secondary Filters & Sort Dropdowns -->
+      <div class="dropdowns-row">
+        <div class="control-group">
+          <label for="store-select" class="filter-label">Store</label>
+          <select id="store-select" class="select-control">
+            <option value="ALL">All Stores</option>
+            <option value="Amazon">Amazon</option>
+            <option value="B&H">B&H</option>
+            <option value="Best Buy">Best Buy</option>
+            <option value="Costco">Costco</option>
+            <option value="Home Depot">Home Depot</option>
+            <option value="Newegg">Newegg</option>
+            <option value="Sephora">Sephora</option>
+            <option value="Target">Target</option>
+            <option value="Walmart">Walmart</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label for="discount-select" class="filter-label">Min Discount</label>
+          <select id="discount-select" class="select-control">
+            <option value="0">All Discounts</option>
+            <option value="15">15%+ Off</option>
+            <option value="25">25%+ Off</option>
+            <option value="35">35%+ Off</option>
+            <option value="50">50%+ Off</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label for="sort-select" class="filter-label">Sort By</label>
+          <select id="sort-select" class="select-control">
+            <option value="best-verdict">Best Verdict First</option>
+            <option value="biggest-discount">Biggest Discount First</option>
+            <option value="lowest-price">Lowest Price First</option>
+          </select>
+        </div>
+
+        <div class="control-group control-reset">
+          <button id="reset-btn" class="reset-button" type="button">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Results Status Bar -->
+    <div class="results-bar">
+      <div class="results-count" id="results-count">Showing 36 of 36 deals</div>
+      <div class="verdict-legend">
+        <span class="legend-tag tag-new-low">NEW LOW</span>
+        <span class="legend-tag tag-strong-deal">STRONG DEAL</span>
+        <span class="legend-tag tag-routine-sale">ROUTINE SALE</span>
+        <span class="legend-tag tag-inflated">INFLATED</span>
+      </div>
+    </div>
+
+    <!-- Deals Grid Container -->
+    <section class="deals-grid" id="deals-grid" aria-live="polite">
+      <!-- Deal cards dynamically injected here -->
+    </section>
+
+    <!-- Empty State -->
+    <div class="empty-state" id="empty-state" style="display: none;">
+      <div class="empty-icon">&#128269;</div>
+      <h3>No deals match your search</h3>
+      <p>Try clearing your search terms or relaxing your category and discount filters.</p>
+      <button class="reset-button" id="empty-reset-btn" type="button">Reset All Filters</button>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-note">
+        <strong>Price Integrity Guarantee:</strong> All 36 deals were individually verified on <strong>2026-11-27</strong> (Beijing Time / CST) across official retailer storefronts and vetted deal desks. No algorithms or sponsored placements.
+      </p>
+      <p class="footer-links-note">
+        Links navigate directly to retailer product pages at Amazon, Best Buy, Walmart, Target, Home Depot, Costco, B&amp;H, Newegg, and Sephora.
+      </p>
+      <p class="footer-copy">&copy; 2026 DealPulse · Black Friday &amp; Cyber Week Deal Finder</p>
+    </div>
+  </footer>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
